@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: charming-hopper-0620af04d5-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: charming-hopper-0620af04d5
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
